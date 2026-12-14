@@ -246,7 +246,7 @@ pub fn ask(key: &str, body: &Value) -> Result<Vec<u8>, String> {
         .timeout_connect(Some(Duration::from_secs(20)))
         .timeout_global(Some(Duration::from_secs(240)))
         .http_status_as_error(false)
-        .user_agent(concat!("CutCraft-Borders/", env!("CARGO_PKG_VERSION")))
+        .user_agent(concat!("PowerWhittle-Borders/", env!("CARGO_PKG_VERSION")))
         .tls_config(
             ureq::tls::TlsConfig::builder()
                 .root_certs(ureq::tls::RootCerts::PlatformVerifier)
