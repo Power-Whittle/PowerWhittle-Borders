@@ -8,5 +8,5 @@ kind = "tool"
 version = "0.1.0"
 needs_cutcraft = ">=0.7.4"
 platforms = ["windows-x64", "linux-x64", "macos-arm64"]
-license = "LicenseRef-CutCraft"
+license = "LicenseRef-PowerWhittle"
 program = "cutcraft-borders"
