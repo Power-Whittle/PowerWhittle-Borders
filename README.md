@@ -22,9 +22,9 @@ billed to your own Google account.
 PowerWhittle runs it; you never need to.
 
 ```text
-cutcraft-borders picture STYLE RATIO DETAILS OUT   one repeat of a moulding, as a picture
-cutcraft-borders depth PICTURE RATIO OUT           that picture's depth map (white highest)
-cutcraft-borders styles                            the styles, one "id<TAB>name" a line
+powerwhittle-borders picture STYLE RATIO DETAILS OUT   one repeat of a moulding, as a picture
+powerwhittle-borders depth PICTURE RATIO OUT           that picture's depth map (white highest)
+powerwhittle-borders styles                            the styles, one "id<TAB>name" a line
 ```
 
 The key comes in the `POWERWHITTLE_GOOGLE_API_KEY` environment variable.

@@ -43,10 +43,10 @@ jobs:
           # 22.04 keeps the program runnable on older glibc distributions
           - os: ubuntu-22.04
             name: linux-x86_64
-            exe: cutcraft-borders
+            exe: powerwhittle-borders
           - os: windows-latest
             name: windows-x86_64
-            exe: cutcraft-borders.exe
+            exe: powerwhittle-borders.exe
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -86,7 +86,7 @@ jobs:
           for arch in aarch64 x86_64; do
             cargo build --release --target "$arch-apple-darwin"
             rm -rf pack && mkdir pack
-            cp addon.toml README.md LICENSE "target/$arch-apple-darwin/release/cutcraft-borders" pack/
+            cp addon.toml README.md LICENSE "target/$arch-apple-darwin/release/powerwhittle-borders" pack/
             (cd pack && zip -r "../out/borders-macos-$arch.zip" .)
           done
       - uses: actions/upload-artifact@v4
