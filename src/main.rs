@@ -1,16 +1,16 @@
-//! `cutcraft-borders`: PowerWhittle runs it behind its Generate Border form.
+//! `powerwhittle-borders`: PowerWhittle runs it behind its Generate Border form.
 //!
 //! ```text
-//! cutcraft-borders picture STYLE RATIO DETAILS OUT   one repeat of a moulding, as a picture
-//! cutcraft-borders depth PICTURE RATIO OUT           that picture's depth map (white highest)
-//! cutcraft-borders styles                            the styles, one "id<TAB>name" a line
+//! powerwhittle-borders picture STYLE RATIO DETAILS OUT   one repeat of a moulding, as a picture
+//! powerwhittle-borders depth PICTURE RATIO OUT           that picture's depth map (white highest)
+//! powerwhittle-borders styles                            the styles, one "id<TAB>name" a line
 //! ```
 //!
 //! The key comes in the `POWERWHITTLE_GOOGLE_API_KEY` environment variable, never on the command
 //! line (where other programs could read it). What went wrong goes to standard error, in
 //! words for the person, and the program ends with a failure.
 
-use cutcraft_borders::{
+use powerwhittle_borders::{
     DEPTH_PROMPT, KEY_VARIABLE, RATIOS, STYLES, ask, env_variable, mime_of, picture_prompt, request,
 };
 use std::process::ExitCode;
@@ -41,8 +41,8 @@ fn main() -> ExitCode {
         }),
         _ => {
             eprintln!(
-                "usage: cutcraft-borders picture STYLE RATIO DETAILS OUT\n       \
-                 cutcraft-borders depth PICTURE RATIO OUT\n       cutcraft-borders styles"
+                "usage: powerwhittle-borders picture STYLE RATIO DETAILS OUT\n       \
+                 powerwhittle-borders depth PICTURE RATIO OUT\n       powerwhittle-borders styles"
             );
             return ExitCode::from(2);
         }
